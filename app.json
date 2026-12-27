@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Luma Studio",
+    "slug": "luma-studio",
+    "scheme": "lumastudio",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Luma Studio needs access to your photos so you can edit them.",
+        "NSCameraUsageDescription": "Luma Studio can use your camera to capture photos for editing."
+      },
+      "bundleIdentifier": "com.anonymous.luma-studio"
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      "package": "com.anonymous.lumastudio"
+    },
+    "plugins": [
+      "expo-status-bar"
+    ]
+  }
+}
